@@ -1,13 +1,10 @@
-#include <stdio.h>
+#include "my_string.h"
 
-char my_strcpy(char *dest, char *str) {
-	dest = str;
+char my_strcpy(char *dest, const char *str) {
+	for(int i = 0;; i++) {
+		dest[i] = str[i];
+		if(str[i] == '\0') 
+			break;
+	}
 	return *dest;
-}
-
-int main(void) {
-	char dest[16];
-	char str[16] = {"imverypunk"};
-	my_strcpy(dest, str);
-	printf("%s\n", dest);
 }
