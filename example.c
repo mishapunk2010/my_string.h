@@ -22,4 +22,13 @@ int main(void) {
 
 	char dest1[] = {"hello"};
 	my_strcat(dest1, " world");
+	//my_strncat(dest1, " world", 5);
+	
+	char str3[] = "The rain in Spain falls mainly on the plains";
+	char *ptr = my_strstr(str3, "a");
+	if(ptr != NULL) {
+		printf("%s\n", ptr);
+	}
+
+	my_strchr(str, 'p');
 }
